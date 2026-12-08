@@ -21,7 +21,7 @@
         <webdrivermanager.version>6.4.0</webdrivermanager.version>
         <exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
         <logback.version>1.6.8</logback.version>
-        <allure.version>3.1.1</allure.version>
+        <allure.version>3.2.0</allure.version>
         <aspectj.version>1.9.27</aspectj.version>
         <download-maven-plugin.version>1.13.0</download-maven-plugin.version>
         <skipTests>false</skipTests>
